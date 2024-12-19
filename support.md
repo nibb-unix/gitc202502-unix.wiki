@@ -6,9 +6,9 @@
 
 ## UNIX 環境の構築に関する資料
 
-* [Mac UNIX環境構築ガイド]()
-* [Windows10 UNIX環境構築ガイド]()
-* [Windows11 UNIX環境構築ガイド]()
+* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202502-unix/blob/main/documents/terminal.pdf)
+* [Windows10 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202502-unix/blob/main/documents/WSL_win10.pdf)
+* [Windows11 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202502-unix/blob/main/documents/WSL_win11.pdf)
 
 ## 解析用ソフトウェアを自身のPCにインストールする方法（R以外）
 * [[Mac|Mac_app]]
