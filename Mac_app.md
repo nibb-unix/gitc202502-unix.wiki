@@ -8,7 +8,7 @@
 
 ### Macに解析用ソフトウェアをインストール
 
-1. [Mac UNIX環境構築ガイド]() に従って、Command Line Tools と Homebrew をインストール
+1. [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202502-unix/blob/main/documents/brew.pdf) に従って、Command Line Tools と Homebrew をインストール
 
 2. Homebrew の formula を最新のものに更新
 ```
@@ -80,6 +80,6 @@ pip3 install HTSeq
 
 #### 参考：
 * [Homebrew(パッケージ管理システム）(wikipedia)](https://ja.wikipedia.org/wiki/Homebrew_(%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0))
-* [Homebrewの使い方と用語集]()
+* [Homebrewの使い方と用語集](https://github.com/nibb-unix/gitc202502-unix/blob/main/documents/brew.pdf)
 * [python (wikipedia)](https://ja.wikipedia.org/wiki/Python)
 * [pip (wikipedia)](https://ja.wikipedia.org/wiki/Pip)
