@@ -36,6 +36,7 @@
 * [[エディタとスクリプト|]]
 * [[UNIXによるテキストファイル処理|]]
 * [[AI解析入門|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/8_AI.pdf]] (先行公開中 宿題もご確認ください)
+  * 演習で使用するファイル 詳細は宿題をご覧ください [alexnet.ipynb](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/alexnet.ipynb)
 * [[おわりに|]]
 
 #### 講義資料補足
