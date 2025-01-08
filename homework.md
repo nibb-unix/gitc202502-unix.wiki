@@ -75,7 +75,7 @@ FASTQフォーマットは、次世代シーケンサーの出力するシーケ
 
 
 ## AI解析入門に関する宿題
-0) テキストを通読する
+0) [講義テキスト(AI解析入門)](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/8_AI.pdf)を通読する
 1) Googleアカウントをつくる
 2) [Google Colab](https://colab.research.google.com)にログインする
 3) alexnet.ipynbをアップロードする
