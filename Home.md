@@ -35,7 +35,7 @@
 * [[クオリティコントロールとNGS基本ツール|]]
 * [[エディタとスクリプト|]]
 * [[UNIXによるテキストファイル処理|]]
-* [[AI解析入門|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/8_AI.pdf]]
+* [[AI解析入門|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/8_AI.pdf]] (先行公開中 宿題もご確認ください)
 * [[おわりに|]]
 
 #### 講義資料補足
