@@ -80,7 +80,7 @@ AI解析入門の講義において、Google Colab上での操作体験・実行
 0) [講義テキスト(AI解析入門)](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/8_AI.pdf)を通読する
 1) Googleアカウントをつくる
 2) [Google Colab](https://colab.research.google.com)にログインする
-3) alexnet.ipynbをアップロードする
+3) [alexnet.ipynb](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/alexnet.ipynb)をGithubからダウンロードし、Google Colabにアップロードする
 4) ランタイムのタイプをGPUになっていることを確認
 5) コードを走らせてみる
 6) コードを通読してみる
