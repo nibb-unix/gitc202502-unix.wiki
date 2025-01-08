@@ -77,14 +77,14 @@ FASTQフォーマットは、次世代シーケンサーの出力するシーケ
 ## AI解析入門に関する宿題
 AI解析入門の講義において、Google Colab上での操作体験・実行を行います。Google Colabを使用できない場合は講師が実演する内容をご確認ください。
 
-0) [講義テキスト(AI解析入門)](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/8_AI.pdf)を通読する
-1) Googleアカウントをつくる
-2) [Google Colab](https://colab.research.google.com)にログインする
-3) [alexnet.ipynb](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/alexnet.ipynb)をGithubからダウンロードし、Google Colabにアップロードする
-  3-1) alexnet.ipynb のリンクをクリックし、[Download raw file]を選択することでダウンロードを行う
-  3-2) 
-4) [ランタイプ] → [ランタイプのタイプを変更] → [ハードウェアアクセラレータ]をCPUからGPUに変更して保存する
-5) コード左側の再生ボタンを押すか、shift+Enterを押してコードを実行してみる
-6) コードの内容を通読してみる
+0. [講義テキスト(AI解析入門)](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/8_AI.pdf)を通読する
+1. Googleアカウントをつくる
+2. [Google Colab](https://colab.research.google.com)にログインする
+3. [alexnet.ipynb](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/alexnet.ipynb)をGithubからダウンロードし、Google Colabにアップロードする <br>
+3-1. alexnet.ipynb のリンクをクリックし、[Download raw file]を選択することでダウンロードを行う<br>
+3-2. 
+4. [ランタイプ] → [ランタイプのタイプを変更] → [ハードウェアアクセラレータ]をCPUからGPUに変更して保存する
+5. コード左側の再生ボタンを押すか、shift+Enterを押してコードを実行してみる
+6. コードの内容を通読してみる
 
 以上
