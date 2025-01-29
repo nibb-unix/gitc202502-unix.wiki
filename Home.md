@@ -52,7 +52,7 @@
 
 ## サンプルデータ
 
-* [[サンプルデータ|]]
+* [[サンプルデータ|https://www.nibb.ac.jp/gitc/dataset/gitc202502.html]]
 
 ## よくある質問
 * [[FAQ|FAQ]]
