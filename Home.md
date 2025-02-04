@@ -29,6 +29,7 @@
 * [[UNIX基本コマンド|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/1_unix.pdf]]
 * [[R入門|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/2_R.pdf]]
 * [[統計学入門|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/3_statistics.pdf]]
+  * 2025/02/04 15:20 資料の一部(P.38)を修正しました。 [[Errata|Errata]]
   
 #### 2/5分
 * [[NGS基本データフォーマット|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/4_format.pdf]]
