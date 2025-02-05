@@ -38,7 +38,7 @@
 * [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/7_text.pdf]]
 * [[AI解析入門|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/8_AI.pdf]] (宿題もご確認ください)
   * [alexnet.ipynb](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/alexnet.ipynb) 演習で使用するファイル 詳細は[宿題](https://github.com/nibb-unix/gitc202502-unix/wiki/homework#ai解析入門に関する宿題)をご覧ください
-* [[おわりに|]]
+* [[おわりに|https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/9_closing.pdf]]
 
 #### 講義資料補足
 * [[macOSにおけるhomebrewの使い方|https://github.com/nibb-unix/gitc202502-unix/blob/main/documents/brew.pdf]]
