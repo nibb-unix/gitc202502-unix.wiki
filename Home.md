@@ -72,19 +72,15 @@
 - [RCCSホームページ](https://ccportal.ims.ac.jp/)
 
 #### R
-- [R home](http://cran.r-project.org/)
+- [R home](https://www.r-project.org/)
     - R本家サイト
-- [R japanese Wiki](http://www.okadajp.org/RWiki/)
-    - R日本語Wiki
-- [Try R](http://tryr.codeschool.com/levels/1/challenges/3)
-    - R自習サイト（予習におすすめ）
 
 #### 次世代シーケンサー解析コマンド
 - [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
     - ショートリードのリファレンスデータへのマッピング
 - [samtools](http://www.htslib.org)
     - マッピング結果ファイルの処理
-- [HTSeq](http://htseq.readthedocs.io/en/release_0.9.1/)
+- [HTSeq](https://htseq.readthedocs.io/en/latest/)
     - マッピング結果を領域ごとにカウント
 - [Seqkit](https://github.com/shenwei356/seqkit)
     - 高速 FASTA/FASTQ 操作ツール
