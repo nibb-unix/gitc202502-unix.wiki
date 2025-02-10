@@ -94,7 +94,7 @@
 
 自習による発展学習の参考に。
 
-- [入門UNIXシェルプログラミング](http://www.sbcr.jp/products/4797321946.html)
+- [マスタリングLinuxシェルスクリプト 第2版](https://www.oreilly.co.jp/books/9784814400119/)
     - 高度なシェルスクリプト作成を目指す方に
 - [Rによる統計解析](https://www.ohmsha.co.jp/book/9784274067570/)
     - インストールから実際の解析まで
